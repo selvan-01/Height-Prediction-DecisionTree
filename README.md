@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="thumbnail36.png" width="800">
+</p>
+
+---
+
 # 📏 Height Prediction using Decision Tree (Streamlit Web App)
 
 ## 🚀 Project Overview
@@ -90,6 +96,11 @@ streamlit run app.py
 * Add download report option
 
 ---
+## 🔗 Links
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/senthamil45)
+- 🌍 [Portfolio](https://senthamill.vercel.app/)
+- 💻 [GitHub](https://github.com/selvan-01/Height-Prediction-DecisionTree.git)
 
 ## 🙌 Author
 
